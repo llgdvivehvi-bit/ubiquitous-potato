@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KRATOS NEBULA: 2D Canvas Shooter</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Changa:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="game-wrapper">
+        <canvas id="gameCanvas"></canvas>
+        
+        <div class="hud">
+            <h1 class="title">KRATOS NEBULA</h1>
+            <div class="stats-panel">
+                <p>النقاط: <span id="scoreDisplay">0</span></p>
+                <p>الصحة: <span id="healthDisplay">100%</span></p>
+                <button id="restartBtn" class="btn hidden">إعادة اللعب</button>
+            </div>
+        </div>
+
+        <div id="gameOverScreen" class="game-overlay hidden">
+            <h2>انتهت اللعبة! 💥</h2>
+            <p>نقاطك النهائية: <span id="finalScore">0</span></p>
+            <button id="finalRestartBtn" class="btn">ابدأ تحدي جديد</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
